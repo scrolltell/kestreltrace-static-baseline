@@ -1,0 +1,26 @@
+Copyright (c) 2026 ScrollTell (Mostafa Yehia). All rights reserved.
+
+EVALUATION & SHOWCASE LICENSE
+
+This repository is made publicly available by ScrollTell solely for personal
+inspection, technical evaluation, and verification of ScrollTell's exported
+Next.js and TypeScript code quality.
+
+Permitted Use:
+- Viewing, cloning, building, and running this repository locally for evaluation.
+
+Prohibited Use:
+- Redistribution, sublicensing, or public mirroring of this repository or its
+  section components.
+- Selling, packaging, or distributing these components or layouts as a standalone
+  template, UI kit, theme pack, or competing service on any marketplace or platform.
+
+Customer Export Ownership:
+Users who generate and export their own projects directly through the ScrollTell
+service (https://scrolltell.com) receive full commercial ownership and distribution
+rights for their exported projects as governed by the ScrollTell Terms of Service
+(https://scrolltell.com/terms, Section 5.3).
+
+Third-Party Components:
+Underlying open-source libraries (including Next.js, React, Tailwind CSS, Radix UI,
+and Lucide Icons) remain subject to their respective MIT and ISC licenses.
