@@ -2,7 +2,10 @@
 
 Static **Next.js 16 + TypeScript** baseline (`Version A`) for the **KestrelTrace** concept project (`3m 27s` editing time in [ScrollTell](https://scrolltell.com), `1.05 MB` static export). Demonstrates clean component structure, dark/light theme tokens, and zero proprietary runtime.
 
-> **Concept Project Disclosure:** KestrelTrace is a non-commercial concept project (OpenTelemetry-native LLM agent tracing) created to evaluate developer comprehension and showcase clean Next.js static export structure. Live GSAP scroll choreography is experienced in the interactive preview and included in full project exports.
+> **Concept Project Disclosure:** KestrelTrace is a non-commercial concept project (OpenTelemetry-native LLM agent tracing) created to evaluate developer comprehension and showcase clean Next.js static export structure.
+> - **Live Static Baseline (this repo):** [https://kestreltrace-static.scrolltell.com/](https://kestreltrace-static.scrolltell.com/)
+> - **Live Animated Preview (GSAP Individual Mode):** [https://kestreltrace.scrolltell.com/](https://kestreltrace.scrolltell.com/) *(GSAP choreography is included in full project exports via [ScrollTell](https://scrolltell.com))*
+
 
 ---
 
