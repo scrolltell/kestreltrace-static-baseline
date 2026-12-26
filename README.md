@@ -83,7 +83,8 @@ npm run serve
     ├── package.json
     ├── postcss.config.mjs
     ├── README.md
-    └── tsconfig.json
+    ├── tsconfig.json
+    └── wrangler.jsonc
 ```
 
 ---
